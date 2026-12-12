@@ -8,7 +8,7 @@
 <p align="center">$\color{#d4cec9}{\textsf{𝚙𝚎𝚎𝚙　﹙　ₒᵣ　𝚋𝚊𝚜𝚒𝚕　﹚}}$
 <p align="center">$\color{#d4cec9}{\textsf{𝚑𝚎 / 𝚑𝚒𝚖　𝟷𝟽𝚢𝚘　𝚖𝚊𝚕𝚎　|　𝚒𝚗𝚏𝚓　𝟺𝚠𝟹　𝚗𝚎𝚞𝚝𝚛𝚊𝚕　𝚐𝚘𝚘𝚍}}$
 <p align="center">$\color{#d4cec9}{\textsf{𝚠𝚛𝚒𝚝𝚎𝚛　+　𝚙𝚒𝚊𝚗𝚒𝚜𝚝　|　𝚖𝚘𝚘𝚖𝚒𝚗　𝚖𝚊𝚍𝚗𝚎𝚜𝚜𝚌𝚘𝚖𝚋𝚊𝚝　𝚢𝚞𝚖𝚎𝚗𝚒𝚔𝚔𝚒　𝚜𝚙𝚊𝚌𝚎𝚏𝚞𝚗𝚎𝚛𝚊𝚕}}$
-<p align="center"><a href="https://github.com/pt-hall-of-media/">𝚑𝚊𝚕𝚕-𝚘𝚏-𝚖𝚎𝚍𝚒𝚊</a>　<a href="https://github.com/pt-walk-of-fame">𝚠𝚊𝚕𝚔-𝚘𝚏-𝚏𝚊𝚖𝚎</a>　<a href="https://github.com/ponytowncosplayers">𝚙𝚘𝚗𝚢𝚝𝚘𝚠𝚗𝚌𝚘𝚜𝚙𝚕𝚊𝚢𝚎𝚛𝚜</a>
+<p align="center"><a href="https://github.com/pt-hall-of-media/">𝚑𝚊𝚕𝚕-𝚘𝚏-𝚖𝚎𝚍𝚒𝚊</a>　<a href="https://github.com/pt-walk-of-fame">𝚠𝚊𝚕𝚔-𝚘𝚏-𝚏𝚊𝚖𝚎</a>　<a href="https://github.com/ponytowncosplayers">𝚙𝚘𝚗𝚢𝚝𝚘𝚠𝚗𝚌𝚘𝚜𝚙𝚕𝚊𝚢𝚎𝚛𝚜</a> <a href="https://github.com/knox-event">𝚔𝚗𝚘𝚡-𝚎𝚟𝚎𝚗𝚝</a>
 <p align="center">$\color{#d4cec9}{\textsf{・　・　・　・　・}}$
 <p align="center"> <a href="https://guns.lol/peepzoz">𝗴𝘂𝗻𝘀.𝗹𝗼𝗹</a>　<a href="https://www.exophase.com/user/peepzoz/">𝗲𝘅𝗼𝗽𝗵𝗮𝘀𝗲</a>　<a href="https://passportdex.com/peep">𝗽𝗮𝘀𝘀𝗽𝗼𝗿𝘁𝗱𝗲𝘅</a>
 </p>
